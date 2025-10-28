@@ -5,13 +5,13 @@ It showcases a personal **DevOps & Cloud Portfolio** built using **HTML and CSS*
 
 ---
 
-## 🚀 Live Demo
+## Live Demo
 🔗 **View Portfolio:** [https://nishika10.github.io/cloud-devops-portfolio/](https://nishika10.github.io/cloud-devops-portfolio/)
 
 ---
 
 
-## 🛠️ Technologies Used
+## Technologies Used
 - **HTML5**
 - **CSS3**
 - **Git & GitHub Pages** (for hosting)
@@ -44,4 +44,5 @@ It showcases a personal **DevOps & Cloud Portfolio** built using **HTML and CSS*
 
 ### Projects Section
 ![Projects Section](Screenshots/projects.png)
+
 
